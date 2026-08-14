@@ -4,273 +4,19 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Hana Olu — Where Hawaiian & Japanese beauty meet nature</title>
-<meta name="description" content="Hana Olu — handcrafted sugar scrubs and natural body care. Where Hawaiian and Japanese beauty meet nature. Coming soon." />
+<meta name="description" content="Handcrafted body creams, sugar scrubs and body oils. Where Hawaiian and Japanese beauty meet nature. Made in small batches by Momi Kealoha." />
 <meta name="theme-color" content="#F8F2E6" />
-
-<meta property="og:title" content="Hana Olu — Coming soon" />
-<meta property="og:description" content="Where Hawaiian & Japanese beauty meet nature. Handcrafted sugar scrubs & body care." />
+<meta property="og:title" content="Hana Olu — Where Hawaiian & Japanese beauty meet nature" />
+<meta property="og:description" content="Handcrafted body creams, sugar scrubs and body oils. Where Hawaiian and Japanese beauty meet nature. Made in small batches by Momi Kealoha." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://hanaolu.com" />
-
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='95 980 175 175'><path d='M 178.117 1000.63 C 182.577 996.022 185.15 993.124 190.368 989.358 C 200.269 998.288 206.632 1004.59 208.317 1018.35 C 211.154 1020.12 211.992 1022.4 213.651 1025.36 C 228.556 1023.73 233.409 1023.45 248.373 1027.86 C 246.708 1033.64 244.797 1039.98 243.254 1045.72 L 242.792 1047.39 C 254.392 1053.42 259.733 1050.13 250.721 1067.87 C 248.626 1071.99 244.556 1075.04 240.865 1077.72 C 243.016 1079.5 245.388 1081.22 247.03 1083.43 C 239.634 1079.62 235.532 1082.14 227.014 1084.47 C 230.705 1086.3 236.634 1089.02 239.89 1091.21 C 238.047 1091.99 234.308 1093.47 232.682 1094.33 C 236.564 1106.77 236.283 1111.83 234.609 1124.55 L 234.006 1124.51 C 227.429 1124.07 225.167 1123.83 218.842 1122.75 C 217.897 1127.75 217.207 1131.8 215.931 1136.78 L 215.51 1138.48 C 186.014 1135.8 178.025 1124.37 180.113 1097.13 C 180.619 1090.53 179.927 1082.09 180.16 1075.18 L 177.78 1075.29 C 177.164 1108.22 186.609 1133.63 143.504 1138.55 C 142.433 1133.49 141.346 1128.71 140.563 1123.57 C 136.45 1123.82 128.87 1125.05 125.13 1123.89 C 123.77 1123.47 123.104 1118.65 123.022 1117.5 C 121.961 1102.54 124.352 1093.9 134.702 1083.22 C 132.04 1081.07 130.401 1081.26 126.978 1080.9 C 112.631 1077.47 103.11 1070.42 101.338 1054.54 C 105.774 1052.11 110.328 1049.9 114.984 1047.93 C 112.228 1041.55 110.289 1035.57 108.152 1028.95 C 119.501 1025.59 135.255 1022.06 146.413 1027.59 L 148.802 1026.8 C 145.994 1010.4 153.29 998.771 166.481 989.447 C 170.604 993.249 174.156 996.653 178.117 1000.63 z' fill='%23C5B0E0'/></svg>" />
-
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@500;600&display=swap" rel="stylesheet" />
-
-<style>
-  :root {
-    --cream:        #F8F2E6;
-    --cream-deep:   #ECE9E4;
-    --paper:        #FBF7EE;
-    --pink:         #F8D2DD;
-    --pink-rendered:#D79AB8;
-    --lavender:     #C5B0E0;
-    --lavender-rendered: #A494BE;
-    --ink:          #6E5D8F;
-    --body:         #3B2E33;
-    --body-soft:    #5A484F;
-    --body-mute:    rgba(59, 46, 51, 0.58);
-
-    --font-serif: 'Cormorant Garamond', Georgia, serif;
-    --font-ui:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  }
-
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { min-height: 100%; }
-
-  body {
-    background:
-      radial-gradient(ellipse 80% 60% at 78% -8%, rgba(248, 210, 221, 0.45), transparent 60%),
-      radial-gradient(ellipse 70% 55% at 12% 108%, rgba(197, 176, 224, 0.28), transparent 60%),
-      linear-gradient(180deg, var(--cream) 0%, var(--cream-deep) 100%);
-    background-attachment: fixed;
-    color: var(--body);
-    font-family: var(--font-serif);
-    font-weight: 400;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    line-height: 1.5;
-    overflow-x: hidden;
-  }
-
-  /* ── Layout ─────────────────────────────────────────────────────────────── */
-  .page {
-    position: relative;
-    min-height: 100svh;
-    min-height: 100vh;
-    display: grid;
-    grid-template-rows: 1fr auto;
-    padding: 32px 24px 24px;
-    isolation: isolate;
-  }
-
-  .hero {
-    align-self: center;
-    text-align: center;
-    max-width: 720px;
-    margin: 0 auto;
-    padding: clamp(24px, 6vh, 64px) 8px;
-    opacity: 0;
-    animation: rise 1100ms cubic-bezier(.2,.7,.2,1) 120ms forwards;
-  }
-
-  @keyframes rise {
-    from { opacity: 0; transform: translateY(14px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  .wordmark {
-    display: block;
-    width: 100%;
-    max-width: 560px;
-    height: auto;
-    margin: 0 auto clamp(20px, 4vh, 36px);
-    opacity: 0;
-    animation: rise 1400ms cubic-bezier(.2,.7,.2,1) 220ms forwards;
-  }
-
-  .tagline {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-weight: 400;
-    font-size: clamp(20px, 3.4vw, 28px);
-    line-height: 1.35;
-    color: var(--ink);
-    letter-spacing: .005em;
-    max-width: 540px;
-    margin: 0 auto clamp(14px, 2.4vh, 22px);
-    opacity: 0;
-    animation: rise 1200ms cubic-bezier(.2,.7,.2,1) 420ms forwards;
-  }
-
-  .descriptor {
-    font-family: var(--font-ui);
-    font-weight: 500;
-    font-size: 12px;
-    letter-spacing: .22em;
-    text-transform: uppercase;
-    color: var(--body-mute);
-    margin-bottom: clamp(28px, 4.5vh, 44px);
-    opacity: 0;
-    animation: rise 1200ms cubic-bezier(.2,.7,.2,1) 580ms forwards;
-  }
-
-  .descriptor .sep {
-    display: inline-block;
-    margin: 0 .7em;
-    color: var(--pink-rendered);
-    opacity: .75;
-    transform: translateY(-1px);
-  }
-
-  .cta-row {
-    display: flex;
-    justify-content: center;
-    opacity: 0;
-    animation: rise 1200ms cubic-bezier(.2,.7,.2,1) 720ms forwards;
-  }
-
-  .cta {
-    display: inline-flex;
-    align-items: center;
-    gap: .55em;
-    font-family: var(--font-ui);
-    font-weight: 600;
-    font-size: 14px;
-    letter-spacing: .14em;
-    text-transform: uppercase;
-    color: var(--ink);
-    background: var(--pink);
-    border: 1px solid color-mix(in srgb, var(--pink-rendered) 32%, transparent);
-    border-radius: 999px;
-    padding: 16px 32px;
-    text-decoration: none;
-    box-shadow:
-      0 1px 0 rgba(255,255,255,0.6) inset,
-      0 8px 24px -12px rgba(215, 154, 184, 0.55);
-    transition: transform 320ms cubic-bezier(.2,.7,.2,1),
-                box-shadow 320ms cubic-bezier(.2,.7,.2,1),
-                background 320ms ease, color 320ms ease, border-color 320ms ease;
-  }
-  .cta:hover, .cta:focus-visible {
-    background: var(--lavender);
-    color: #fff;
-    border-color: color-mix(in srgb, var(--lavender-rendered) 50%, transparent);
-    transform: translateY(-1px);
-    box-shadow:
-      0 1px 0 rgba(255,255,255,0.5) inset,
-      0 14px 30px -14px rgba(164, 148, 190, 0.75);
-  }
-  .cta:focus-visible { outline: 2px solid var(--lavender-rendered); outline-offset: 4px; }
-  .cta .arrow { display: inline-block; transition: transform 320ms cubic-bezier(.2,.7,.2,1); }
-  .cta:hover .arrow { transform: translateX(3px); }
-
-  /* ── Footer ─────────────────────────────────────────────────────────────── */
-  footer {
-    text-align: center;
-    font-family: var(--font-ui);
-    font-size: 11px;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-    color: var(--body-mute);
-    padding: 20px 8px 8px;
-    opacity: 0;
-    animation: rise 1200ms cubic-bezier(.2,.7,.2,1) 900ms forwards;
-  }
-  footer .row {
-    display: inline-flex;
-    align-items: center;
-    gap: 14px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  footer .dot {
-    width: 3px; height: 3px; border-radius: 50%;
-    background: var(--pink-rendered);
-    opacity: .6;
-    display: inline-block;
-  }
-  footer a {
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
-    padding-bottom: 1px;
-    transition: color 250ms ease, border-color 250ms ease;
-  }
-  footer a:hover { color: var(--lavender-rendered); border-bottom-color: var(--lavender-rendered); }
-
-  /* ── Drifting petals (decorative, behind content) ───────────────────────── */
-  .petals {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    overflow: hidden;
-  }
-  .petals svg {
-    position: absolute;
-    opacity: 0;
-    will-change: transform, opacity;
-    filter: drop-shadow(0 6px 14px rgba(164, 148, 190, 0.15));
-  }
-  .petal-1 { top: -10vh; left: 12%; width: 44px; animation: drift1 26s linear 1s infinite; }
-  .petal-2 { top: -10vh; left: 68%; width: 30px; animation: drift2 34s linear 5s infinite; }
-  .petal-3 { top: -10vh; left: 42%; width: 56px; animation: drift3 42s linear 11s infinite; }
-  .petal-4 { top: -10vh; left: 86%; width: 24px; animation: drift1 30s linear 18s infinite; }
-
-  @keyframes drift1 {
-    0%   { transform: translate3d(0, -10vh, 0) rotate(-10deg);  opacity: 0; }
-    8%   { opacity: .55; }
-    50%  { transform: translate3d(40px, 55vh, 0) rotate(90deg); opacity: .55; }
-    92%  { opacity: .35; }
-    100% { transform: translate3d(-30px, 115vh, 0) rotate(200deg); opacity: 0; }
-  }
-  @keyframes drift2 {
-    0%   { transform: translate3d(0, -10vh, 0) rotate(15deg);   opacity: 0; }
-    10%  { opacity: .45; }
-    50%  { transform: translate3d(-60px, 55vh, 0) rotate(-80deg); opacity: .45; }
-    100% { transform: translate3d(20px, 115vh, 0) rotate(-220deg); opacity: 0; }
-  }
-  @keyframes drift3 {
-    0%   { transform: translate3d(0, -10vh, 0) rotate(0deg);    opacity: 0; }
-    12%  { opacity: .32; }
-    50%  { transform: translate3d(70px, 55vh, 0) rotate(160deg); opacity: .32; }
-    100% { transform: translate3d(-40px, 115vh, 0) rotate(320deg); opacity: 0; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .hero, .wordmark, .tagline, .descriptor, .cta-row, footer {
-      opacity: 1 !important;
-      animation: none !important;
-      transform: none !important;
-    }
-    .petals { display: none; }
-  }
-
-  /* ── Mobile tuning ──────────────────────────────────────────────────────── */
-  @media (max-width: 480px) {
-    .page { padding: 20px 18px 16px; }
-    .wordmark { max-width: 320px; }
-    .tagline { font-size: 22px; }
-    .descriptor { font-size: 11px; letter-spacing: .2em; }
-    .descriptor .sep { display: block; height: 4px; margin: 6px auto; visibility: hidden; }
-    .descriptor .line { display: block; }
-    .cta { padding: 14px 26px; font-size: 13px; }
-    .petal-3 { width: 40px; }
-    .petal-1 { width: 32px; }
-    footer { font-size: 10px; letter-spacing: .16em; }
-    footer .row { gap: 10px; }
-  }
-
-  @media (min-width: 900px) {
-    .wordmark { max-width: 620px; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-<!-- Sakura symbol — defined once, referenced for favicon (via data-URI above) and drift petals -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="sakura" viewBox="95 980 180 180">
     <path d="M 178.117 1000.63 C 182.577 996.022 185.15 993.124 190.368 989.358 C 200.269 998.288 206.632 1004.59 208.317 1018.35 C 211.154 1020.12 211.992 1022.4 213.651 1025.36 C 228.556 1023.73 233.409 1023.45 248.373 1027.86 C 246.708 1033.64 244.797 1039.98 243.254 1045.72 L 242.792 1047.39 C 254.392 1053.42 259.733 1050.13 250.721 1067.87 C 248.626 1071.99 244.556 1075.04 240.865 1077.72 C 243.016 1079.5 245.388 1081.22 247.03 1083.43 C 239.634 1079.62 235.532 1082.14 227.014 1084.47 C 230.705 1086.3 236.634 1089.02 239.89 1091.21 C 238.047 1091.99 234.308 1093.47 232.682 1094.33 C 236.564 1106.77 236.283 1111.83 234.609 1124.55 L 234.006 1124.51 C 227.429 1124.07 225.167 1123.83 218.842 1122.75 C 217.897 1127.75 217.207 1131.8 215.931 1136.78 L 215.51 1138.48 C 186.014 1135.8 178.025 1124.37 180.113 1097.13 C 180.619 1090.53 179.927 1082.09 180.16 1075.18 L 177.78 1075.29 C 177.164 1108.22 186.609 1133.63 143.504 1138.55 C 142.433 1133.49 141.346 1128.71 140.563 1123.57 C 136.45 1123.82 128.87 1125.05 125.13 1123.89 C 123.77 1123.47 123.104 1118.65 123.022 1117.5 C 121.961 1102.54 124.352 1093.9 134.702 1083.22 C 132.04 1081.07 130.401 1081.26 126.978 1080.9 C 112.631 1077.47 103.11 1070.42 101.338 1054.54 C 105.774 1052.11 110.328 1049.9 114.984 1047.93 C 112.228 1041.55 110.289 1035.57 108.152 1028.95 C 119.501 1025.59 135.255 1022.06 146.413 1027.59 L 148.802 1026.8 C 145.994 1010.4 153.29 998.771 166.481 989.447 C 170.604 993.249 174.156 996.653 178.117 1000.63 z" fill="#C5B0E0"/>
@@ -280,21 +26,8 @@
     <path d="M 108.152 1028.95 C 119.501 1025.59 135.255 1022.06 146.413 1027.59 C 149.248 1042.01 155 1046.15 162.382 1056.91 C 165.553 1059.69 179.127 1068.32 169.56 1068.66 C 168.809 1068.68 168.059 1068.72 167.31 1068.77 C 147.099 1069.53 143.141 1077.57 126.978 1080.9 C 112.631 1077.47 103.11 1070.42 101.338 1054.54 C 105.774 1052.11 110.328 1049.9 114.984 1047.93 C 112.228 1041.55 110.289 1035.57 108.152 1028.95 z" fill="#C5B0E0"/>
     <path d="M 208.317 1018.35 C 211.154 1020.12 211.992 1022.4 213.651 1025.36 C 211.727 1026.36 210.372 1026.75 209.867 1028.93 C 206.675 1042.72 202.052 1047.58 193.777 1058.19 C 189.66 1062.18 186.301 1065.23 181.813 1068.83 C 194.297 1069.02 194.086 1068.76 206.332 1071.54 C 210.449 1073.66 216.066 1075.61 220.568 1077.9 C 228.962 1082.18 233.915 1078.95 240.865 1077.72 C 243.016 1079.5 245.388 1081.22 247.03 1083.43 C 239.634 1079.62 235.532 1082.14 227.014 1084.47 C 230.705 1086.3 236.634 1089.02 239.89 1091.21 C 238.047 1091.99 234.308 1093.47 232.682 1094.33 C 223.926 1075.92 200.946 1072.09 182.798 1071.56 C 189.653 1078.95 193.882 1082.12 199.684 1090.68 C 196.26 1087.97 193.5 1085.86 190.313 1082.82 C 188.837 1081.42 181.508 1073.09 180.16 1075.18 L 177.78 1075.29 C 174.116 1072.42 166.595 1086.94 159.774 1089.77 L 159.555 1089.68 C 159.089 1088.16 173.651 1072.74 175.506 1070.66 C 154.643 1072.8 152.397 1071.83 134.702 1083.22 C 132.04 1081.07 130.401 1081.26 126.978 1080.9 C 143.141 1077.57 147.099 1069.53 167.31 1068.77 C 168.059 1068.72 168.809 1068.68 169.56 1068.66 C 179.127 1068.32 165.553 1059.69 162.382 1056.91 C 155 1046.15 149.248 1042.01 146.413 1027.59 L 148.802 1026.8 L 149.314 1028.39 C 155.204 1047.25 162.131 1053.49 176.535 1066.09 C 176.836 1063.44 176.886 1051.03 178.73 1051.22 C 179.135 1051.93 178.62 1057.65 181.158 1056.65 L 181.149 1056.44 C 185.172 1060.08 183.107 1060.54 187.328 1057.35 L 187.344 1057.36 C 186.809 1058.14 186.474 1060.04 187.464 1060.65 C 199.637 1052.32 206.991 1032.54 208.317 1018.35 z" fill="#F8F2E6"/>
   </symbol>
-</svg>
-
-<div class="petals" aria-hidden="true">
-  <svg class="petal-1"><use href="#sakura"/></svg>
-  <svg class="petal-2"><use href="#sakura"/></svg>
-  <svg class="petal-3"><use href="#sakura"/></svg>
-  <svg class="petal-4"><use href="#sakura"/></svg>
-</div>
-
-<main class="page">
-  <section class="hero">
-
-    <!-- Master wordmark, inlined and cropped to the wordmark bounds (original SVG canvas was 2048×2048 with a cream background — both stripped so the page background shows through) -->
-    <svg class="wordmark" viewBox="80 800 1900 410" role="img" aria-label="Hana Olu" xmlns="http://www.w3.org/2000/svg">
-      <path d="M 465.466 1089.15 C 484.882 1065.71 513.911 1028.76 544.999 1021.42 C 549.808 1020.28 559.76 1024.25 563.576 1027.51 C 576.103 1038.2 568.531 1060.64 562.835 1073.23 C 555.075 1090.87 543.058 1108.2 533.897 1124.75 C 529.377 1132.91 515.11 1155.33 514.471 1163.27 C 512.416 1188.81 544.664 1166.93 551.588 1160.43 C 574.221 1139.2 587.376 1117.86 601.575 1091.03 C 618.408 1061.86 650.957 1028.41 685.37 1022.14 C 706.265 1018.21 715.339 1032.23 721.782 1049.43 C 725.89 1041.34 729.89 1033.19 733.779 1024.98 L 758.06 1025.12 C 734.238 1068.05 706.94 1109.68 686.771 1154.39 C 679.717 1170.61 691.335 1179.76 706.199 1172.52 C 729.492 1161.17 744.112 1135.1 759.956 1115.77 C 782.248 1088.57 793.986 1055.48 811.33 1025.02 L 831.94 1025.12 C 814.597 1062.33 794.643 1097.58 777.678 1134.91 C 796.118 1109.56 866.663 1001.28 905.89 1025.48 C 947.877 1051.38 846.432 1151.53 863.199 1172.94 C 882.563 1184.71 925.294 1130.73 934.241 1115.93 C 956.464 1079.16 979.136 1041.39 1021.38 1024.87 C 1046.76 1014.95 1060.33 1025.65 1069.24 1049.69 C 1073.64 1041.52 1077.94 1033.3 1082.13 1025.02 L 1106.46 1024.98 C 1093.9 1046.78 1027.48 1151.99 1033.19 1168.19 C 1034.12 1170.81 1035.49 1172.3 1037.97 1173.54 C 1043 1176.06 1050.74 1173.93 1055.48 1171.71 C 1071.38 1164.26 1086.56 1144.79 1096.73 1130.93 C 1100.43 1125.88 1103.44 1119.8 1107.99 1115.45 C 1110.13 1113.41 1111.47 1112.85 1114.37 1113.24 L 1115.55 1115.01 C 1111.79 1130.14 1077.31 1170.02 1062.7 1177.28 C 1020.82 1198.07 1014.45 1162.57 1025.59 1131.23 C 1026.45 1128.85 1027.34 1126.48 1028.28 1124.13 C 1014.19 1140.89 998.6 1166.58 979.471 1177.06 C 941.775 1197.71 930.657 1164.51 931.09 1134.96 C 917.156 1151.14 894.307 1181.54 871.93 1183.68 C 864.675 1184.39 857.457 1182.01 852.041 1177.13 C 829.15 1156.56 858.021 1109.31 869.92 1090.11 L 874.551 1083.09 L 875.333 1081.68 C 878.697 1075.7 910.854 1034.66 895.494 1030.73 C 879.478 1026.64 854.687 1052.63 844.764 1062.7 C 811.254 1098.47 784.35 1139.74 757.665 1180.54 C 750.107 1180.57 742.248 1180.72 734.726 1180.45 L 742.671 1162.7 C 739.703 1161.11 738.747 1160.02 735.423 1159.37 C 721.948 1173.43 690.962 1199.87 674.75 1170.77 C 667.979 1158.61 675.877 1136.56 680.646 1124.02 C 664.42 1144.4 640.216 1181.68 612.803 1183.48 C 588.372 1185.08 583.223 1156.01 582.841 1138.07 C 573.742 1149.88 563.384 1161.55 551.945 1171.15 C 542.729 1178.89 532.265 1185.22 519.719 1183.84 C 513.27 1183.13 508.775 1181.44 504.823 1176.21 C 499.745 1169.49 498.426 1161.22 498.681 1152.98 C 500.096 1107.28 552.476 1061.59 554.309 1037.51 C 554.523 1034.7 553.838 1033.77 552.063 1031.72 C 516.226 1018.59 429.521 1153.77 412.147 1180.3 L 388.762 1180.24 C 395.712 1167.05 403.107 1149.76 409.793 1135.96 L 443.85 1067.31 C 442.225 1065.32 442.295 1065.44 440.015 1064.23 C 390.209 1097.21 340.677 1119.18 279.909 1105.93 C 275.365 1104.94 269.023 1103.87 265.247 1101.3 L 262.355 1101.11 C 259.667 1100.06 258.091 1099.37 255.507 1098.03 L 255.161 1098.44 L 239.89 1091.21 C 236.634 1089.02 230.705 1086.3 227.014 1084.47 C 235.532 1082.14 239.634 1079.62 247.03 1083.43 C 260.122 1093.68 288.252 1099.91 304.505 1101.02 C 361.563 1104.91 422.047 1072.21 462.538 1034.1 L 482.535 1033.97 C 476.552 1045.23 460.81 1074.66 456.429 1086.16 C 457.464 1086.28 458.095 1086.2 458.456 1086.6 C 458.434 1087.33 456.176 1088.42 456.579 1089.34 C 457.426 1091.27 459.163 1092.07 460.795 1090.39 C 461.292 1090.07 461.789 1089.76 462.287 1089.44 C 463.816 1088.53 463.75 1088.51 465.466 1089.15 z" fill="#D79AB8"/>
+  <symbol id="wordmark" viewBox="80 800 1900 410">
+<path d="M 465.466 1089.15 C 484.882 1065.71 513.911 1028.76 544.999 1021.42 C 549.808 1020.28 559.76 1024.25 563.576 1027.51 C 576.103 1038.2 568.531 1060.64 562.835 1073.23 C 555.075 1090.87 543.058 1108.2 533.897 1124.75 C 529.377 1132.91 515.11 1155.33 514.471 1163.27 C 512.416 1188.81 544.664 1166.93 551.588 1160.43 C 574.221 1139.2 587.376 1117.86 601.575 1091.03 C 618.408 1061.86 650.957 1028.41 685.37 1022.14 C 706.265 1018.21 715.339 1032.23 721.782 1049.43 C 725.89 1041.34 729.89 1033.19 733.779 1024.98 L 758.06 1025.12 C 734.238 1068.05 706.94 1109.68 686.771 1154.39 C 679.717 1170.61 691.335 1179.76 706.199 1172.52 C 729.492 1161.17 744.112 1135.1 759.956 1115.77 C 782.248 1088.57 793.986 1055.48 811.33 1025.02 L 831.94 1025.12 C 814.597 1062.33 794.643 1097.58 777.678 1134.91 C 796.118 1109.56 866.663 1001.28 905.89 1025.48 C 947.877 1051.38 846.432 1151.53 863.199 1172.94 C 882.563 1184.71 925.294 1130.73 934.241 1115.93 C 956.464 1079.16 979.136 1041.39 1021.38 1024.87 C 1046.76 1014.95 1060.33 1025.65 1069.24 1049.69 C 1073.64 1041.52 1077.94 1033.3 1082.13 1025.02 L 1106.46 1024.98 C 1093.9 1046.78 1027.48 1151.99 1033.19 1168.19 C 1034.12 1170.81 1035.49 1172.3 1037.97 1173.54 C 1043 1176.06 1050.74 1173.93 1055.48 1171.71 C 1071.38 1164.26 1086.56 1144.79 1096.73 1130.93 C 1100.43 1125.88 1103.44 1119.8 1107.99 1115.45 C 1110.13 1113.41 1111.47 1112.85 1114.37 1113.24 L 1115.55 1115.01 C 1111.79 1130.14 1077.31 1170.02 1062.7 1177.28 C 1020.82 1198.07 1014.45 1162.57 1025.59 1131.23 C 1026.45 1128.85 1027.34 1126.48 1028.28 1124.13 C 1014.19 1140.89 998.6 1166.58 979.471 1177.06 C 941.775 1197.71 930.657 1164.51 931.09 1134.96 C 917.156 1151.14 894.307 1181.54 871.93 1183.68 C 864.675 1184.39 857.457 1182.01 852.041 1177.13 C 829.15 1156.56 858.021 1109.31 869.92 1090.11 L 874.551 1083.09 L 875.333 1081.68 C 878.697 1075.7 910.854 1034.66 895.494 1030.73 C 879.478 1026.64 854.687 1052.63 844.764 1062.7 C 811.254 1098.47 784.35 1139.74 757.665 1180.54 C 750.107 1180.57 742.248 1180.72 734.726 1180.45 L 742.671 1162.7 C 739.703 1161.11 738.747 1160.02 735.423 1159.37 C 721.948 1173.43 690.962 1199.87 674.75 1170.77 C 667.979 1158.61 675.877 1136.56 680.646 1124.02 C 664.42 1144.4 640.216 1181.68 612.803 1183.48 C 588.372 1185.08 583.223 1156.01 582.841 1138.07 C 573.742 1149.88 563.384 1161.55 551.945 1171.15 C 542.729 1178.89 532.265 1185.22 519.719 1183.84 C 513.27 1183.13 508.775 1181.44 504.823 1176.21 C 499.745 1169.49 498.426 1161.22 498.681 1152.98 C 500.096 1107.28 552.476 1061.59 554.309 1037.51 C 554.523 1034.7 553.838 1033.77 552.063 1031.72 C 516.226 1018.59 429.521 1153.77 412.147 1180.3 L 388.762 1180.24 C 395.712 1167.05 403.107 1149.76 409.793 1135.96 L 443.85 1067.31 C 442.225 1065.32 442.295 1065.44 440.015 1064.23 C 390.209 1097.21 340.677 1119.18 279.909 1105.93 C 275.365 1104.94 269.023 1103.87 265.247 1101.3 L 262.355 1101.11 C 259.667 1100.06 258.091 1099.37 255.507 1098.03 L 255.161 1098.44 L 239.89 1091.21 C 236.634 1089.02 230.705 1086.3 227.014 1084.47 C 235.532 1082.14 239.634 1079.62 247.03 1083.43 C 260.122 1093.68 288.252 1099.91 304.505 1101.02 C 361.563 1104.91 422.047 1072.21 462.538 1034.1 L 482.535 1033.97 C 476.552 1045.23 460.81 1074.66 456.429 1086.16 C 457.464 1086.28 458.095 1086.2 458.456 1086.6 C 458.434 1087.33 456.176 1088.42 456.579 1089.34 C 457.426 1091.27 459.163 1092.07 460.795 1090.39 C 461.292 1090.07 461.789 1089.76 462.287 1089.44 C 463.816 1088.53 463.75 1088.51 465.466 1089.15 z" fill="#D79AB8"/>
       <path d="M 456.429 1086.16 C 457.464 1086.28 458.095 1086.2 458.456 1086.6 C 458.434 1087.33 456.176 1088.42 456.579 1089.34 C 457.426 1091.27 459.163 1092.07 460.795 1090.39 C 461.292 1090.07 461.789 1089.76 462.287 1089.44 C 463.816 1088.53 463.75 1088.51 465.466 1089.15 C 459.923 1097.16 453.382 1104.74 447.862 1112.94 C 446.517 1114.94 432.733 1134.74 431.56 1134.48 C 435.219 1130.1 442.552 1111.19 446.559 1105.65 C 449.526 1101.55 453.022 1089.37 456.429 1086.16 z" fill="#F8F2E6"/>
       <path d="M 735.423 1159.37 L 738.336 1156.33 C 745.186 1149.18 749.828 1142.61 756.182 1135.31 C 752.407 1143.25 746.965 1155.23 742.671 1162.7 C 739.703 1161.11 738.747 1160.02 735.423 1159.37 z" fill="#F8F2E6"/>
       <path d="M 449.509 1057.1 C 448.203 1059.48 445.285 1065.69 443.85 1067.31 C 442.225 1065.32 442.295 1065.44 440.015 1064.23 C 443.133 1061.63 446.241 1059.52 449.509 1057.1 z" fill="#F8F2E6"/>
@@ -323,29 +56,239 @@
       <path d="M 1157.49 1063.54 C 1172.02 1061.18 1185.79 1070.85 1188.5 1085.33 C 1191.22 1099.8 1181.89 1113.8 1167.48 1116.86 C 1157.85 1118.91 1147.86 1115.58 1141.38 1108.16 C 1134.91 1100.73 1132.97 1090.38 1136.31 1081.11 C 1139.66 1071.85 1147.76 1065.12 1157.49 1063.54 z" fill="#C5B0E0"/>
       <path d="M 255.507 1098.03 C 258.091 1099.37 259.667 1100.06 262.355 1101.11 C 261.381 1101.72 255.954 1104.08 256.051 1104 C 251.57 1107.62 248.003 1103.35 250.899 1099.26 C 251.121 1098.95 254.129 1098.77 255.161 1098.44 L 255.507 1098.03 z" fill="#F8F2E6"/>
       <path d="M 1242.63 1143.2 C 1247.96 1145.6 1246.9 1147.02 1245.73 1152.82 C 1239.9 1150.45 1241.12 1149.58 1242.63 1143.2 z" fill="#F8F2E6"/>
-    </svg>
+  </symbol>
+</svg>
+<div class="petals" aria-hidden="true">
+  <svg class="petal-1"><use href="#sakura"/></svg>
+  <svg class="petal-2"><use href="#sakura"/></svg>
+  <svg class="petal-3"><use href="#sakura"/></svg>
+  <svg class="petal-4"><use href="#sakura"/></svg>
+  <svg class="petal-5"><use href="#sakura"/></svg>
+</div>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="Hana Olu — home">
+      <span class="mark"><svg viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg></span>
+      <span class="brand-wm"><svg viewBox="80 800 1900 410" role="img" aria-label="Hana Olu"><use href="#wordmark"/></svg></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="index.html#collections">Collections</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
 
-    <p class="tagline">Where Hawaiian &amp; Japanese beauty meet nature.</p>
-
-    <p class="descriptor">
-      <span class="line">Handcrafted sugar scrubs &amp; body care</span><span class="sep">·</span><span class="line">Coming soon</span>
-    </p>
-
-    <div class="cta-row">
-      <a class="cta" href="https://tally.so/r/dWkjZd" target="_blank" rel="noopener noreferrer">
-        Join the waitlist <span class="arrow">→</span>
-      </a>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="shell hero-grid">
+      <div class="hero-copy reveal">
+        <div class="hero-wm"><svg viewBox="80 800 1900 410" role="img" aria-label="Hana Olu"><use href="#wordmark"/></svg></div>
+        <p class="hero-tag">Where Hawaiian &amp; Japanese beauty meet nature.</p>
+        <p class="hero-sub">Body creams, sugar scrubs and body oils, handcrafted in small batches with natural ingredients from two beauty traditions.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="shop.html">Explore the collections <span class="arrow">&rarr;</span></a>
+          <a class="btn btn-ghost" href="https://tally.so/r/dWkjZd" target="_blank" rel="noopener noreferrer">Join the waitlist</a>
+        </div>
+      </div>
+      <div class="hero-media reveal d2">
+        <svg class="mark-float" viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg>
+        <div class="frame ar-tall"><div class="ph"><svg class="ph-mark" viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg><span class="ph-label">Product photo &mdash; hero moment</span></div></div>
+        <div class="hero-badge">
+          <span class="hb-script">small</span>
+          <span class="hb-label">batches, made by hand</span>
+        </div>
+      </div>
     </div>
   </section>
 
-  <footer>
-    <div class="row">
-      <span>&copy; Hana Olu</span>
-      <span class="dot" aria-hidden="true"></span>
-      <a href="https://instagram.com/hanaolubeauty" target="_blank" rel="noopener noreferrer">@hanaolubeauty</a>
+  <!-- TWO WORLDS -->
+  <section class="section" id="story">
+    <div class="shell worlds-grid">
+      <div class="worlds-media reveal">
+        <div class="frame ar-portrait"><div class="ph"><svg class="ph-mark" viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg><span class="ph-label">Product photo &mdash; ingredient still life</span></div></div>
+        <div class="frame ar-portrait"><div class="ph"><svg class="ph-mark" viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg><span class="ph-label">Product photo &mdash; texture detail</span></div></div>
+      </div>
+      <div class="worlds-copy reveal d2">
+        <p class="eyebrow rose">Two worlds, one bloom</p>
+        <h2 class="section-title" style="margin:14px 0 18px;">The meeting of two beauty traditions</h2>
+        <p class="lede">Hana Olu is a name made of two places. <em class="serif-italic">Hana</em> is the Japanese word for flower and bloom. <em class="serif-italic">Olu</em> is the Hawaiian word for comfort and gentleness. Together they hold the idea we build every formula around &mdash; softness that feels like it belongs to you.</p>
+        <div class="split-word">
+          <div class="sw">
+            <div class="sw-word">hana</div>
+            <div class="sw-orig">Japanese</div>
+            <div class="sw-mean">flower, blossom, to bloom</div>
+          </div>
+          <div class="sw">
+            <div class="sw-word">olu</div>
+            <div class="sw-orig">Hawaiian</div>
+            <div class="sw-mean">comfort, ease, gentleness</div>
+          </div>
+        </div>
+        <a class="textlink" href="about.html">Read our story <span class="arrow">&rarr;</span></a>
+      </div>
     </div>
-  </footer>
-</main>
+  </section>
 
+  <hr class="rule short reveal" />
+
+  <!-- COLLECTIONS -->
+  <section class="section" id="collections">
+    <div class="shell">
+      <div class="section-head reveal" style="margin-bottom:clamp(40px,7vh,80px);">
+        <p class="eyebrow">The collections</p>
+        <h2 class="section-title">Three ways to care for your skin</h2>
+        <p class="lede">A small, considered range. Each one built around a few natural ingredients we trust, for all skin types.</p>
+      </div>
+      <div class="collections">
+
+        <div class="collection-row reveal">
+          <div class="collection-media">
+            <span class="tag-round">01 &middot; Body Creams</span>
+            <div class="frame ar-landscape"><div class="ph"><svg class="ph-mark" viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg><span class="ph-label">Product photo &mdash; body cream</span></div></div>
+          </div>
+          <div class="collection-copy">
+            <div class="collection-index">01</div>
+            <h3>Body Creams</h3>
+            <p class="col-ingredients">Kukui &middot; Camellia</p>
+            <p>Rich and slow to absorb, made with kukui and camellia oils to soften and comfort dry skin. The one you reach for after a long day.</p>
+            <a class="textlink" href="shop.html">View the collection <span class="arrow">&rarr;</span></a>
+          </div>
+        </div>
+
+        <div class="collection-row flip reveal">
+          <div class="collection-media">
+            <span class="tag-round">02 &middot; Sugar Scrubs</span>
+            <div class="frame ar-landscape"><div class="ph"><svg class="ph-mark" viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg><span class="ph-label">Product photo &mdash; sugar scrub</span></div></div>
+          </div>
+          <div class="collection-copy">
+            <div class="collection-index">02</div>
+            <h3>Sugar Scrubs</h3>
+            <p class="col-ingredients">Hawaiian sea salt &middot; Japanese rice bran</p>
+            <p>A gentle polish that leaves skin smooth and awake, blending Hawaiian sea salts with Japanese rice bran. Rinses clean, never greasy.</p>
+            <a class="textlink" href="shop.html">View the collection <span class="arrow">&rarr;</span></a>
+          </div>
+        </div>
+
+        <div class="collection-row reveal">
+          <div class="collection-media">
+            <span class="tag-round">03 &middot; Body Oils</span>
+            <div class="frame ar-landscape"><div class="ph"><svg class="ph-mark" viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg><span class="ph-label">Product photo &mdash; body oil</span></div></div>
+          </div>
+          <div class="collection-copy">
+            <div class="collection-index">03</div>
+            <h3>Body Oils</h3>
+            <p class="col-ingredients">Monoi &middot; Yuzu &middot; Awapuhi</p>
+            <p>Light, fast-sinking oils with monoi, yuzu and awapuhi botanicals for a soft finish and a quiet, natural scent. Lovely straight after a shower.</p>
+            <a class="textlink" href="shop.html">View the collection <span class="arrow">&rarr;</span></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RITUAL -->
+  <section class="section ritual">
+    <div class="shell">
+      <div class="section-head reveal" style="max-width:560px;margin-bottom:clamp(34px,6vh,64px);">
+        <p class="eyebrow rose">The ritual</p>
+        <h2 class="section-title">Three unhurried steps</h2>
+        <p class="lede">However you like to care for your skin, our range is made to layer together &mdash; polish, nourish, and seal.</p>
+      </div>
+      <div class="ritual-grid">
+        <div class="ritual-card reveal">
+          <div class="r-num">01</div>
+          <h4>Polish</h4>
+          <hr class="rule r-rule" />
+          <p>Start with a sugar scrub to smooth and soften. Sea salt and rice bran lift away the day and leave skin ready.</p>
+        </div>
+        <div class="ritual-card reveal d1">
+          <div class="r-num">02</div>
+          <h4>Nourish</h4>
+          <hr class="rule r-rule" />
+          <p>Follow with a body cream. Kukui and camellia oils sink in slowly to comfort and hydrate for the long haul.</p>
+        </div>
+        <div class="ritual-card reveal d2">
+          <div class="r-num">03</div>
+          <h4>Seal</h4>
+          <hr class="rule r-rule" />
+          <p>Finish with a few drops of body oil. Monoi and yuzu botanicals lock in softness and leave a gentle glow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER -->
+  <section class="section founder">
+    <div class="shell founder-grid">
+      <div class="founder-media reveal">
+        <div class="frame ar-portrait"><div class="ph"><svg class="ph-mark" viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg><span class="ph-label">Portrait &mdash; Momi in the studio</span></div></div>
+      </div>
+      <div class="founder-copy reveal d2">
+        <p class="eyebrow" style="margin-bottom:20px;">A note from the founder</p>
+        <blockquote class="founder-quote">&ldquo;I grew up between two ideas of beauty &mdash; my Hawaiian family, and a love of the care and patience in Japanese skincare. Hana Olu is my <span class="em">honest, curious</span> way of bringing them together, one small batch at a time.&rdquo;</blockquote>
+        <div class="founder-sign">
+          <span class="sig">Momi Kealoha</span>
+          <span class="role">Founder &amp; Formulator</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAITLIST -->
+  <section class="section waitlist">
+    <div class="shell">
+      <div class="waitlist-card reveal">
+        <span class="mark"><svg viewBox="95 980 180 180" aria-hidden="true"><use href="#sakura"/></svg></span>
+        <h2>Be the first to bloom</h2>
+        <p>We are handcrafting the first collection now. Join the waitlist and we will let you know the moment it is ready &mdash; a gift, not a transaction.</p>
+        <a class="btn btn-primary" href="https://tally.so/r/dWkjZd" target="_blank" rel="noopener noreferrer">Join the waitlist <span class="arrow">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer" id="contact">
+  <div class="shell">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-wm"><svg viewBox="80 800 1900 410" role="img" aria-label="Hana Olu"><use href="#wordmark"/></svg></div>
+        <p class="footer-tag serif-italic">Where Hawaiian &amp; Japanese beauty meet nature.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="index.html#collections">Collections</a></li>
+          <li><a href="about.html">Our Story</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://instagram.com/hanaolubeauty" target="_blank" rel="noopener noreferrer">Instagram &mdash; @hanaolubeauty</a></li>
+          <li><a href="mailto:hanaolubeauty@gmail.com">hanaolubeauty@gmail.com</a></li>
+          <li><a href="https://tally.so/r/dWkjZd" target="_blank" rel="noopener noreferrer">Join the waitlist</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; Hana Olu &middot; Handcrafted in small batches</span>
+      <span class="footer-social">
+        <a href="https://instagram.com/hanaolubeauty" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="mailto:hanaolubeauty@gmail.com">Email</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="app.js" defer></script>
 </body>
 </html>
